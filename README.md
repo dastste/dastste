@@ -1,6 +1,6 @@
 # Hi, I'm Toyeeb Abayomi Olayiwola 👋
 
-## Aspiring Data Analyst
+## Data Analyst | SQL • Power BI • Excel
 
 I'm passionate about turning raw data into meaningful insights through analytics, visualization, and business intelligence.
 
